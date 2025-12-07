@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    int n, i;
+    int first = 0, second = 1, next;
+    printf("Enter how many terms: ");
+    scanf("%d", &n);
+    printf("%d %d ", first, second); // first two terms
+    for(i = 3; i <= n; i++) {
+        next = first + second;
+        printf("%d ", next);
+        first = second;
+        second = next;
+    }
+    return 0;
+}
